@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Apple",
+        "price_per_unit": 100.0,
+        "unit_type": "kg",
+        "stock_quantity": 998.0
+    },
+    {
+        "name": "Banana",
+        "price_per_unit": 200.0,
+        "unit_type": "kg",
+        "stock_quantity": 1998.0
+    }
+]
